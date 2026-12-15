@@ -28,3 +28,4 @@ def remove(a):
 
 
 ## Result
+Thus the program executed successfully.
